@@ -172,7 +172,7 @@ The table stores:
 ## 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/Student_fee_Mng_py.git
+git clone https://github.com/GamecraftRahul/Student_fee_Mng_py.git
 ```
 
 ---
